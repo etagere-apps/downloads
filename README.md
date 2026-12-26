@@ -9,7 +9,8 @@
 </div>
 
 This repository holds no code: it only distributes the apps. Each version is a
-[release](https://github.com/etagere-apps/downloads/releases) with its zip, tagged `<app>-v<version>`.
+[release](https://github.com/etagere-apps/downloads/releases) tagged `<app>-v<version>`, with the app in a disk
+image encrypted with AES-256: anyone can download it, but it only opens with the downloads password.
 
 ## Apps
 
@@ -19,14 +20,14 @@ This repository holds no code: it only distributes the apps. Each version is a
 
 ## Install
 
-1. Download the zip of the app's latest release, under **Assets**.
-2. Open it: the app appears next to it.
-3. Drag it into the **Applications** folder, then open it.
+1. Download the `.dmg` of the app's latest release, under **Assets**.
+2. Open it and enter the downloads password: ask for it if you don't have it.
+3. Drag the app onto the **Applications** link in the window, then open it from Applications.
 
 The apps are signed with a Developer ID certificate and notarized by Apple: they open without a Gatekeeper
 warning.
 
 ## Publishing
 
-Releases are published by each app's `make release`, with its notarized zip. The apps' code stays in their
-private repositories.
+Releases are published by each app's `make release`, which encrypts the notarized app into its disk image. The
+apps' code stays in their private repositories.
