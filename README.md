@@ -6,6 +6,8 @@
 
 [**All releases →**](https://github.com/etagere-apps/downloads/releases)
 
+**English** · [Français](README.fr.md)
+
 </div>
 
 This repository holds no code: it only distributes the apps. Each version is a
